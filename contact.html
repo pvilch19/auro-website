@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Request a Property Video Preview | AURO</title>
+<meta name="description" content="Request a private complimentary property-video preview or contact AURO about cinematic content for your luxury stay.">
+<link rel="canonical" href="https://aurovideo.com/contact.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AURO">
+<meta property="og:title" content="Request a Property Video Preview | AURO">
+<meta property="og:description" content="Request a private complimentary property-video preview or contact AURO about cinematic content for your luxury stay.">
+<meta property="og:url" content="https://aurovideo.com/contact.html">
+<meta property="og:image" content="images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="AURO — home"><img src="images/auro-wordmark-white.png" alt="AURO" class="logo-img"></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#selected-work">Work</a>
+      <a href="packages.html">Services</a>
+      <a href="index.html#created-for">Industries</a>
+      <a href="index.html#process">Process</a>
+      <a href="index.html#what-is-auro">About</a>
+      <a href="contact.html" class="active">Contact</a>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-header" style="text-align:left;padding-bottom:0;">
+    <div class="container reveal">
+      <span class="eyebrow">Contact</span>
+      <h1>Let's Create Your Property Preview</h1>
+      <p class="section-lede">Share your property details, website, and preferred package. AURO will respond with availability, next steps, and the materials required.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="reveal">
+          <!--
+            ============================================================
+            FORM ENDPOINT
+            ============================================================
+            This form is connected to Formspree. If you ever create a
+            new Formspree form, replace the action URL below with the
+            new endpoint.
+
+            Current endpoint:
+              action="https://formspree.io/f/mjybgknw"
+
+            Web3Forms alternative:
+              action="https://api.web3forms.com/submit"
+              + add: <input type="hidden" name="access_key" value="YOUR_KEY">
+
+            Netlify Forms alternative:
+              add data-netlify="true" to this <form> tag
+              + add: <input type="hidden" name="form-name" value="contact">
+            ============================================================
+          -->
+          <form id="contact-form" action="https://formspree.io/f/mjybgknw" method="POST" novalidate>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="full_name" required>
+              </div>
+              <div class="field">
+                <label for="business-name">Business or Property Name</label>
+                <input type="text" id="business-name" name="business_name" required>
+              </div>
+
+              <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="field">
+                <label for="whatsapp">WhatsApp Number <span style="color:var(--text-muted);text-transform:none;letter-spacing:0;">(optional)</span></label>
+                <input type="tel" id="whatsapp" name="whatsapp">
+              </div>
+
+              <div class="field">
+                <label for="website">Property Website</label>
+                <input type="url" id="website" name="property_website" placeholder="https://">
+              </div>
+              <div class="field">
+                <label for="instagram">Instagram Account <span style="color:var(--text-muted);text-transform:none;letter-spacing:0;">(optional)</span></label>
+                <input type="text" id="instagram" name="instagram" placeholder="@yourproperty">
+              </div>
+
+              <div class="field">
+                <label for="property-type">Property Type</label>
+                <select id="property-type" name="property_type" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option>Luxury Vacation Rental</option>
+                  <option>Boutique Hotel</option>
+                  <option>Villa</option>
+                  <option>Cabin</option>
+                  <option>Resort</option>
+                  <option>Retreat Center</option>
+                  <option>Apartment or Residence</option>
+                  <option>Property Management Company</option>
+                  <option>Real Estate Property</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="package">Desired Package</label>
+                <select id="package" name="desired_package" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option>Free Private Preview</option>
+                  <option>Essential Reel</option>
+                  <option>Signature Reel</option>
+                  <option>Property Manager Trial</option>
+                  <option>Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="video-length">Desired Video Length</label>
+                <input type="text" id="video-length" name="desired_length" placeholder="e.g. 30 seconds">
+              </div>
+              <div class="field">
+                <label for="deadline">Preferred Deadline</label>
+                <input type="text" id="deadline" name="preferred_deadline" placeholder="e.g. within 2 weeks">
+              </div>
+
+              <div class="field field-full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your property and what you'd like to highlight."></textarea>
+              </div>
+
+              <div class="field field-full field-checkbox">
+                <input type="checkbox" id="confirm-rights" name="confirm_rights" required>
+                <label for="confirm-rights" style="text-transform:none;letter-spacing:0;font-size:0.9rem;margin-bottom:0;">I confirm that I own, have licensed, or am authorized to provide the photographs, logos, and branding materials submitted for this project.</label>
+              </div>
+
+              <div class="field field-full field-checkbox">
+                <input type="checkbox" id="ok-to-contact" name="ok_to_contact">
+                <label for="ok-to-contact" style="text-transform:none;letter-spacing:0;font-size:0.9rem;margin-bottom:0;">AURO may contact me by email regarding this inquiry.</label>
+              </div>
+
+              <div class="field field-full form-submit">
+                <button type="submit" class="btn btn-primary">Send My Request</button>
+                <!-- Shown instead of a fake success message if the form
+                     endpoint is ever removed or left blank — see script.js -->
+                <p class="form-config-notice" id="form-config-notice">This contact form is still being configured. Please email <a href="mailto:hello@aurovideo.com" style="color:var(--amber);text-decoration:underline;">hello@aurovideo.com</a> directly.</p>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+              <circle cx="22" cy="22" r="21" stroke="#83F9FF" stroke-width="1.4"/>
+              <path d="M13 22.5L19 28.5L31 15.5" stroke="#83F9FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>Thank you. Your request has been received.</h3>
+            <p>AURO will respond within one business day.</p>
+          </div>
+        </div>
+
+        <aside class="contact-sidebar reveal">
+          <h3>Direct Contact</h3>
+          <div class="contact-detail">
+            <span class="label">Email</span>
+            <a href="mailto:hello@aurovideo.com">hello@aurovideo.com</a>
+          </div>
+          <div class="contact-detail">
+            <span class="label">Website</span>
+            <a href="https://aurovideo.com">aurovideo.com</a>
+          </div>
+          <div class="contact-detail">
+            <span class="label">Response Time</span>
+            <span>Within one business day</span>
+          </div>
+          <p class="contact-reassurance">Your property materials and preview will remain private unless written permission is provided for public portfolio use.</p>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <img src="images/auro-wordmark-white.png" alt="" class="footer-watermark" aria-hidden="true">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <span class="footer-logo" aria-label="AURO"><img src="images/auro-wordmark-white.png" alt="AURO" class="logo-img"></span>
+        <p class="footer-tagline">Premium video content for hospitality and travel.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html#selected-work">Work</a></li>
+          <li><a href="packages.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button class="footer-terms-btn" data-open-terms>Project Terms</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@aurovideo.com">hello@aurovideo.com</a></li>
+          <li><a href="https://aurovideo.com">aurovideo.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 AURO. All rights reserved.</span>
+      <span>AURO is an independent property-content service and is not affiliated with any booking platform or hotel group.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" data-modal="terms">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="terms-heading">
+    <button class="modal-close" data-close-terms aria-label="Close">&times;</button>
+    <h2 id="terms-heading">Project Terms</h2>
+    <ol>
+      <li>The client confirms they own, have licensed, or are otherwise authorized to provide the photographs, footage, and branding materials submitted for the project.</li>
+      <li>The client is responsible for reviewing the final content for accuracy against the actual property.</li>
+      <li>AI-assisted motion may occasionally produce minor visual inconsistencies.</li>
+      <li>Delivery timelines begin once all required materials have been received.</li>
+      <li>Revision limits depend on the selected package or agreement.</li>
+      <li>Final unwatermarked files are delivered after any required payment has been received.</li>
+      <li>AURO does not guarantee bookings, revenue, engagement, or occupancy resulting from any video.</li>
+      <li>Preview videos remain watermarked and are treated as private until approved.</li>
+      <li>Use of a project in AURO's public portfolio requires the client's written permission.</li>
+      <li>Music use is subject to the license agreed for the project.</li>
+      <li>Requests outside the original project brief may require an additional fee.</li>
+      <li>Cancellation and refund outcomes depend on the amount of work already completed.</li>
+    </ol>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

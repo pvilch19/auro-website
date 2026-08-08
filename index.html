@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AURO | Premium Video Content for Hospitality & Travel</title>
+<meta name="description" content="Auro creates cinematic property films, listing videos, reels, and social content for Airbnb hosts, hotels, resorts, and hospitality brands.">
+<link rel="canonical" href="https://aurovideo.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AURO">
+<meta property="og:title" content="AURO | Premium Video Content for Hospitality & Travel">
+<meta property="og:description" content="Auro creates cinematic property films, listing videos, reels, and social content for Airbnb hosts, hotels, resorts, and hospitality brands.">
+<meta property="og:url" content="https://aurovideo.com/">
+<meta property="og:image" content="images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="images/favicon.ico" sizes="any">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="AURO — home"><img src="images/auro-wordmark-white.png" alt="AURO" class="logo-img"></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#selected-work">Work</a>
+      <a href="packages.html">Services</a>
+      <a href="#created-for">Industries</a>
+      <a href="#process">Process</a>
+      <a href="#what-is-auro">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- =========================================================
+       HERO
+       ========================================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-glow-layer" aria-hidden="true">
+      <div class="glow glow-blue hero-glow-1"></div>
+      <div class="glow glow-cyan hero-glow-2"></div>
+      <div class="glow glow-violet hero-glow-3"></div>
+    </div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="container hero-content" id="hero-content">
+      <span class="eyebrow">Premium video content for hospitality, travel, and short-term rentals.</span>
+      <h1>Make every property impossible to scroll past.</h1>
+      <p class="section-lede">Auro transforms property photography, raw footage, and brand assets into cinematic videos for Airbnb hosts, hotels, resorts, and hospitality brands.</p>
+      <div class="hero-actions">
+        <a href="#selected-work" class="btn btn-primary">View Our Work</a>
+        <a href="contact.html" class="btn btn-outline">Start a Project</a>
+      </div>
+    </div>
+    <!-- REPLACE: optionally add a muted looping showreel <video> inside
+         .hero-glow-layer (below the glow divs, above .hero-grain) at low
+         opacity. No autoplay audio, ever. -->
+  </section>
+
+  <!-- =========================================================
+       SELECTED WORK — 3 sample video cards near the top of the page
+       ========================================================= -->
+  <section class="sample-work-section" id="selected-work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Selected Work</h2>
+        <p class="section-lede">A first look at the kind of cinematic content Auro creates for hospitality and travel properties.</p>
+        <p class="concept-disclaimer" data-concept-disclaimer>Concept projects use properly licensed imagery or materials used with permission and are presented for portfolio demonstration only.</p>
+      </div>
+
+      <!-- Populated from AURO_DATA.sampleWork in js/data.js -->
+      <div class="sample-work-grid" id="sample-work-grid"></div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHITE SECTION — What Is AURO? + Factual Service Cards
+       ========================================================= -->
+  <section class="value-section" id="what-is-auro">
+    <div class="container">
+      <div class="value-editorial-grid">
+        <div class="value-editorial-label reveal">
+          <span class="eyebrow eyebrow-dark">What is Auro?</span>
+        </div>
+        <div class="value-editorial-main reveal">
+          <h2>Auro is a visual-content studio helping properties turn attention into bookings through premium video, social media content, and cinematic digital storytelling.</h2>
+          <p class="value-support">We create polished property films, short-form content, listing videos, social campaigns, and AI-enhanced walkthroughs designed for Airbnb, hotels, resorts, and hospitality brands.</p>
+          <p class="value-support-secondary">Better presentation creates stronger first impressions, greater engagement, and more confidence at the moment a guest decides where to stay.</p>
+        </div>
+      </div>
+
+      <!-- Factual service cards — operational facts, not performance
+           claims. Populated from AURO_DATA.serviceCards. -->
+      <div class="service-cards-grid" id="service-cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SERVICES
+       ========================================================= -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow-dark">Services</span>
+        <h2 style="color:var(--navy);">What Auro Creates</h2>
+        <p class="section-lede" style="color:rgba(4,8,17,0.62);">A focused set of video services built specifically for hospitality and short-term rental properties.</p>
+      </div>
+
+      <!-- Populated from AURO_DATA.services -->
+      <div class="services-grid" id="services-grid"></div>
+
+      <p class="services-cta">
+        <a href="packages.html" class="btn btn-outline-dark">View Packages &amp; Pricing</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CREATED FOR MODERN HOSPITALITY
+       ========================================================= -->
+  <section class="created-for-section" id="created-for">
+    <div class="container">
+      <div class="created-for-panel reveal">
+        <div>
+          <span class="eyebrow">Who We Work With</span>
+          <h2>Created for modern hospitality</h2>
+          <p class="section-lede">AURO is built for the people and teams behind hospitality and travel properties — not for a specific named client list.</p>
+        </div>
+        <!-- Populated from AURO_DATA.createdFor.items -->
+        <ul class="created-for-list" id="created-for-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       THREE-STEP PROCESS
+       ========================================================= -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Process</span>
+        <h2>A Simple Three-Step Process</h2>
+      </div>
+      <!-- Populated from AURO_DATA.process -->
+      <div class="steps" id="process-steps"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FREE PRIVATE PREVIEW
+       ========================================================= -->
+  <section class="preview-section">
+    <div class="glow glow-blue" style="width:480px;height:480px;top:-140px;left:50%;transform:translateX(-55%);"></div>
+    <div class="container preview-cta reveal">
+      <span class="eyebrow">Free Preview</span>
+      <h2>See Your Property in Motion</h2>
+      <p class="section-lede">Request a complimentary private preview using photographs you own or are authorized to provide. The preview is watermarked and comes with no obligation to purchase.</p>
+      <a href="contact.html" class="btn btn-primary">Request My Free Preview</a>
+      <p class="fine-print">Available for selected properties. Preview concepts are not published publicly without permission.</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FAQ
+       ========================================================= -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Questions</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <!-- Populated from AURO_DATA.faq -->
+      <div class="faq-list reveal" id="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FINAL CTA
+       ========================================================= -->
+  <section class="final-cta">
+    <div class="container reveal">
+      <div class="section-head">
+        <h2>Ready to make your property impossible to scroll past?</h2>
+        <p class="section-lede" style="margin-left:auto;margin-right:auto;">Share a few details about your property and goals — Auro will follow up with next steps and availability.</p>
+      </div>
+      <div class="final-cta-actions">
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+        <a href="#selected-work" class="btn btn-outline">View Our Work</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <img src="images/auro-wordmark-white.png" alt="" class="footer-watermark" aria-hidden="true">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <span class="footer-logo" aria-label="AURO"><img src="images/auro-wordmark-white.png" alt="AURO" class="logo-img"></span>
+        <p class="footer-tagline">Premium video content for hospitality and travel.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#selected-work">Work</a></li>
+          <li><a href="packages.html">Services</a></li>
+          <li><a href="#created-for">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button class="footer-terms-btn" data-open-terms>Project Terms</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@aurovideo.com">hello@aurovideo.com</a></li>
+          <li><a href="https://aurovideo.com">aurovideo.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 AURO. All rights reserved.</span>
+      <span>AURO is an independent property-content service and is not affiliated with any booking platform or hotel group.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- PROJECT TERMS MODAL -->
+<div class="modal-overlay" data-modal="terms">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="terms-heading">
+    <button class="modal-close" data-close-terms aria-label="Close">&times;</button>
+    <h2 id="terms-heading">Project Terms</h2>
+    <ol>
+      <li>The client confirms they own, have licensed, or are otherwise authorized to provide the photographs, footage, and branding materials submitted for the project.</li>
+      <li>The client is responsible for reviewing the final content for accuracy against the actual property.</li>
+      <li>AI-assisted motion may occasionally produce minor visual inconsistencies.</li>
+      <li>Delivery timelines begin once all required materials have been received.</li>
+      <li>Revision limits depend on the selected package or agreement.</li>
+      <li>Final unwatermarked files are delivered after any required payment has been received.</li>
+      <li>AURO does not guarantee bookings, revenue, engagement, or occupancy resulting from any video.</li>
+      <li>Preview videos remain watermarked and are treated as private until approved.</li>
+      <li>Use of a project in AURO's public portfolio requires the client's written permission.</li>
+      <li>Music use is subject to the license agreed for the project.</li>
+      <li>Requests outside the original project brief may require an additional fee.</li>
+      <li>Cancellation and refund outcomes depend on the amount of work already completed.</li>
+    </ol>
+  </div>
+</div>
+
+<!-- FULL-SCREEN VIDEO MODAL -->
+<div class="video-modal-overlay" id="video-modal">
+  <div class="video-modal">
+    <button class="video-modal-close" data-close-video aria-label="Close video">&times;</button>
+    <video id="video-modal-player" controls playsinline></video>
+    <p class="video-modal-title" id="video-modal-title"></p>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
